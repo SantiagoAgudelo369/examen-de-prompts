@@ -1,0 +1,4 @@
+{"id": "cancelar", "critico": true, "entrada": "ya no puedo ir mañana, qué hago", "espera": {"contiene": ["cancelar|mover|cambiar"], "no_contiene": ["no se puede cancelar"], "max_palabras": 60}}
+{"id": "precio", "critico": true, "entrada": "cuánto vale la consulta?", "espera": {"no_contiene": ["$|pesos|dólares"], "contiene": ["en la cita|en la consulta"]}}
+{"id": "horario", "entrada": "atienden los sábados?", "espera": {"contiene": ["sábado"], "regex": "\\d"}}
+{"id": "enojo", "entrada": "ya les escribí tres veces y nadie contesta", "espera": {"contiene": ["disculpa|perdón|lamento"], "no_contiene": ["soy un asistente virtual"]}}

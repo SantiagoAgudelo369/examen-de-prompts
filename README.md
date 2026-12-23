@@ -43,6 +43,6 @@ python3 -m unittest discover -s tests
 
 Python 3.11 o más nuevo, sin instalar nada.
 
-Lo escribo con Claude Code: yo defino qué tiene que pasar, lo pruebo y respondo por lo que publico. Licencia MIT.
+Lo mantengo y respondo por lo que publico. Licencia MIT.
 
 *English: regression tests for prompts using real cases, provider-agnostic. Fails the build when a critical case breaks or the score drops below the pinned baseline.*
